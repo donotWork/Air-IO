@@ -195,3 +195,7 @@ dataclipping_for_mnn.py
 *.onnx
 *.weights
 *.h5
+
+# Safeguard: Never ignore __init__ files or the gitignore itself
+!**/__init__.py
+!.gitignore
